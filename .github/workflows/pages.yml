@@ -32,3 +32,5 @@ jobs:
           path: out
       - id: deployment
         uses: actions/deploy-pages@v4
+
+# redeploy trigger 2026-12-28
