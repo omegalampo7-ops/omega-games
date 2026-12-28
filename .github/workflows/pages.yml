@@ -22,6 +22,8 @@ jobs:
         run: |
           mkdir -p out
           unzip -q site.zip -d out
+          if [ -f patch.zip ]; then unzip -q -o patch.zip -d out; fi
+          if [ -f godotweb.zip ]; then unzip -q -o godotweb.zip -d out; fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
