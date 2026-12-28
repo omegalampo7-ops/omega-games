@@ -40,3 +40,5 @@ Godot_v4.8-stable_linux.x86_64 --headless --path /workspace/godot-game \
 
 ## حالة الريبو
 `site.zip` (لعبة الكانفس) + `godotweb.zip` (بيلد `/godot/`) + `godot2.zip` (بيلد `/godot2/`).
+
+- 2026-12-28 19:46 EET: redeploy trigger (Gemini player sheet in godot2.zip, pck 70520 / md5 219deaea)
