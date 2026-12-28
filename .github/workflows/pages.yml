@@ -24,7 +24,7 @@ jobs:
           unzip -q site.zip -d out
           if [ -f patch.zip ]; then unzip -q -o patch.zip -d out; fi
           if [ -f godotweb.zip ]; then unzip -q -o godotweb.zip -d out; fi
-          if [ -d out/godot ]; then rm -rf out/godot2; cp -r out/godot out/godot2; fi
+          if [ -d out/godot ]; then rm -rf out/godot2; mkdir -p out/godot2; cp out/godot/godot.wasm out/godot2/index.wasm; fi
           if [ -f godot2.zip ]; then unzip -q -o godot2.zip -d out; fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
